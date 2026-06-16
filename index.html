@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basics of Web Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a class="logo" href="#">Web Basics</a>
+      <div class="nav-links">
+        <a href="#html">HTML</a>
+        <a href="#css">CSS</a>
+        <a href="#javascript">JavaScript</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Task 1</p>
+        <h1>Basics of Web Development</h1>
+        <p>
+          This simple webpage demonstrates foundational HTML structure,
+          CSS styling, and a small JavaScript interaction.
+        </p>
+        <button id="welcomeButton" type="button">Show Message</button>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80"
+        alt="Laptop showing web development code"
+      >
+    </section>
+  </header>
+
+  <main>
+    <section id="html" class="topic-section">
+      <h2>HTML: Page Structure</h2>
+      <p>
+        HTML is used to organize webpage content with elements such as
+        headings, paragraphs, images, links, sections, and buttons.
+      </p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">
+        Learn more about HTML
+      </a>
+    </section>
+
+    <section id="css" class="topic-section accent">
+      <h2>CSS: Styling</h2>
+      <p>
+        CSS controls the visual design of a webpage, including colors, fonts,
+        spacing, layout, and responsive behavior for different screen sizes.
+      </p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">
+        Learn more about CSS
+      </a>
+    </section>
+
+    <section id="javascript" class="topic-section">
+      <h2>JavaScript: Interaction</h2>
+      <p>
+        JavaScript adds behavior to webpages. The button above uses JavaScript
+        to display an alert message when clicked.
+      </p>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">
+        Learn more about JavaScript
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for the 9-day Basics of Web Development timeline.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

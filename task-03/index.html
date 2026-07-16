@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Responsive Quiz and API</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a class="logo" href="#">Task 3</a>
+      <div class="nav-links">
+        <a href="#responsive">Responsive Design</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#api">Live API</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Advanced CSS and JavaScript</p>
+        <h1>Responsive Pages, Interactive Quiz, and Real-Time API Data</h1>
+        <p>
+          This project uses media queries for mobile, tablet, and desktop
+          layouts, then adds JavaScript interactivity through a quiz and a
+          public API request.
+        </p>
+      </div>
+      <div class="hero-stats" aria-label="Project highlights">
+        <div>
+          <strong>3</strong>
+          <span>Screen sizes</span>
+        </div>
+        <div>
+          <strong>5</strong>
+          <span>Quiz questions</span>
+        </div>
+        <div>
+          <strong>API</strong>
+          <span>Live data</span>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="responsive" class="responsive-grid">
+      <article class="info-card">
+        <p class="section-label">Mobile</p>
+        <h2>Small Screens</h2>
+        <p>
+          The page stacks sections vertically, reduces spacing, and keeps
+          buttons full-width for easier tapping.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="section-label">Tablet</p>
+        <h2>Medium Screens</h2>
+        <p>
+          Content uses balanced grid columns so quiz controls and API content
+          stay readable without feeling cramped.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="section-label">Desktop</p>
+        <h2>Large Screens</h2>
+        <p>
+          Wider displays use multi-column layouts, larger type, and generous
+          spacing for a cleaner learning project presentation.
+        </p>
+      </article>
+    </section>
+
+    <section class="project-grid">
+      <article id="quiz" class="panel quiz-panel">
+        <div class="panel-heading">
+          <p class="section-label">Interactive JavaScript</p>
+          <h2>Web Development Quiz</h2>
+          <p id="questionCounter">Question 1 of 5</p>
+        </div>
+
+        <div class="quiz-box">
+          <h3 id="questionText">Loading question...</h3>
+          <div id="answerOptions" class="answer-options"></div>
+          <p id="quizFeedback" class="feedback" role="status"></p>
+        </div>
+
+        <div class="quiz-actions">
+          <button type="button" id="nextQuestion">Next Question</button>
+          <button type="button" id="restartQuiz" class="secondary-button">Restart</button>
+        </div>
+
+        <p id="quizScore" class="score-text">Score: 0</p>
+      </article>
+
+      <article id="api" class="panel api-panel">
+        <div class="panel-heading">
+          <p class="section-label">Public API</p>
+          <h2>Random Joke Fetcher</h2>
+          <p>
+            Click the button to fetch fresh data from a public joke API and
+            display it dynamically on the page.
+          </p>
+        </div>
+
+        <div class="joke-box">
+          <p id="jokeSetup">Press the button to load a joke.</p>
+          <p id="jokePunchline"></p>
+        </div>
+
+        <button type="button" id="loadJoke">Get New Joke</button>
+        <p id="apiStatus" class="status-text" role="status"></p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Task 3: responsive design, interactive JavaScript, and API data.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

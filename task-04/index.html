@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 - Local Storage To-Do App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a class="logo" href="#">Task 4</a>
+      <div class="nav-links">
+        <a href="#app">To-Do App</a>
+        <a href="#storage">Local Storage</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Data Persistence</p>
+        <h1>To-Do List App with Local Storage</h1>
+        <p>
+          Add, complete, delete, and filter tasks. Your list is saved in the
+          browser with localStorage, so it stays available after refreshing.
+        </p>
+      </div>
+      <div class="summary-card">
+        <span id="totalCount">0</span>
+        <p>Total saved tasks</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="app" class="app-panel">
+      <div class="panel-header">
+        <div>
+          <p class="section-label">Interactive App</p>
+          <h2>My Tasks</h2>
+        </div>
+        <button type="button" id="clearCompleted" class="secondary-button">Clear Completed</button>
+      </div>
+
+      <form id="taskForm" class="task-form">
+        <label class="sr-only" for="taskInput">New task</label>
+        <input type="text" id="taskInput" placeholder="Enter a new task">
+        <button type="submit">Add Task</button>
+      </form>
+
+      <div class="filters" aria-label="Task filters">
+        <button type="button" class="filter-button active" data-filter="all">All</button>
+        <button type="button" class="filter-button" data-filter="active">Active</button>
+        <button type="button" class="filter-button" data-filter="completed">Completed</button>
+      </div>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      <p id="emptyMessage" class="empty-message">No tasks yet. Add one above.</p>
+    </section>
+
+    <section id="storage" class="info-grid">
+      <article class="info-card">
+        <p class="section-label">Save</p>
+        <h2>Stored Automatically</h2>
+        <p>Every task is converted to JSON and saved in localStorage whenever the list changes.</p>
+      </article>
+
+      <article class="info-card">
+        <p class="section-label">Retrieve</p>
+        <h2>Loaded on Refresh</h2>
+        <p>When the page opens, JavaScript reads the saved tasks and displays them again.</p>
+      </article>
+
+      <article class="info-card">
+        <p class="section-label">Update</p>
+        <h2>Persistent Changes</h2>
+        <p>Completed and deleted tasks are also updated in localStorage immediately.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Task 4: to-do app with localStorage persistence.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

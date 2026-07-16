@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Contact Form and DOM Practice</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a class="logo" href="#">Task 2</a>
+      <div class="nav-links">
+        <a href="#contact">Contact Form</a>
+        <a href="#layout">Responsive Layout</a>
+        <a href="#todo">To-Do List</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">9 Day Timeline</p>
+        <h1>HTML Forms, CSS Layouts, and JavaScript DOM Manipulation</h1>
+        <p>
+          This project combines a styled contact form, JavaScript validation,
+          Flexbox navigation, CSS Grid content areas, and a dynamic to-do list.
+        </p>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+        alt="Modern desk setup for web development practice"
+      >
+    </section>
+  </header>
+
+  <main>
+    <section id="contact" class="content-card contact-panel">
+      <div>
+        <p class="section-label">Form Validation</p>
+        <h2>Contact Form</h2>
+        <p>
+          Enter your details below. JavaScript checks that every field is filled
+          and that the email address is in the correct format.
+        </p>
+      </div>
+
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your name">
+          <small class="error-message" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com">
+          <small class="error-message" id="emailError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+          <small class="error-message" id="messageError"></small>
+        </div>
+
+        <button type="submit">Submit Form</button>
+        <p class="success-message" id="formSuccess" role="status"></p>
+      </form>
+    </section>
+
+    <section id="layout" class="layout-section">
+      <article class="content-card">
+        <p class="section-label">HTML</p>
+        <h2>Input Fields</h2>
+        <p>
+          The form uses text, email, textarea, and submit controls with clear
+          labels so users know exactly what to enter.
+        </p>
+      </article>
+
+      <article class="content-card">
+        <p class="section-label">CSS</p>
+        <h2>Responsive Design</h2>
+        <p>
+          Flexbox arranges the navigation, while CSS Grid organizes the content
+          cards and adjusts them for smaller screens.
+        </p>
+      </article>
+
+      <article class="content-card">
+        <p class="section-label">JavaScript</p>
+        <h2>DOM Updates</h2>
+        <p>
+          JavaScript reads form values, displays validation messages, creates
+          new list items, and removes tasks from the page.
+        </p>
+      </article>
+    </section>
+
+    <section id="todo" class="content-card todo-panel">
+      <div>
+        <p class="section-label">DOM Manipulation</p>
+        <h2>Dynamic To-Do List</h2>
+        <p>Add tasks for your 9-day learning timeline and remove them when complete.</p>
+      </div>
+
+      <form id="todoForm" class="todo-form">
+        <label class="sr-only" for="todoInput">New task</label>
+        <input type="text" id="todoInput" placeholder="Add a new task">
+        <button type="submit">Add Task</button>
+      </form>
+
+      <ul id="todoList" class="todo-list" aria-live="polite">
+        <li>
+          <span>Practice contact form fields</span>
+          <button type="button" class="remove-task">Remove</button>
+        </li>
+        <li>
+          <span>Test JavaScript validation</span>
+          <button type="button" class="remove-task">Remove</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created for Task 2: forms, validation, responsive layout, and DOM manipulation.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

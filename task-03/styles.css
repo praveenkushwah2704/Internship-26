@@ -1,0 +1,328 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #243040;
+  background: #f3f6fa;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #2167a8;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #d8e1ea;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 18px 24px;
+}
+
+.logo {
+  color: #182536;
+  font-size: 1.15rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: 32px;
+  align-items: center;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.eyebrow,
+.section-label {
+  margin: 0 0 8px;
+  color: #24735f;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: #182536;
+  line-height: 1.2;
+}
+
+h1 {
+  margin-bottom: 18px;
+  font-size: 3rem;
+}
+
+h2 {
+  margin-bottom: 12px;
+  font-size: 1.55rem;
+}
+
+h3 {
+  margin-bottom: 18px;
+  font-size: 1.35rem;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.hero-stats div {
+  min-height: 120px;
+  padding: 20px;
+  background: #eaf3f1;
+  border: 1px solid #cddfd9;
+  border-radius: 8px;
+}
+
+.hero-stats strong,
+.hero-stats span {
+  display: block;
+}
+
+.hero-stats strong {
+  color: #155f4e;
+  font-size: 1.8rem;
+}
+
+main {
+  display: grid;
+  gap: 28px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+.responsive-grid,
+.project-grid {
+  display: grid;
+  gap: 22px;
+}
+
+.responsive-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.project-grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.95fr);
+  align-items: start;
+}
+
+.info-card,
+.panel {
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #d8e1ea;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(24, 37, 54, 0.08);
+}
+
+.panel-heading {
+  margin-bottom: 22px;
+}
+
+.quiz-box,
+.joke-box {
+  padding: 22px;
+  background: #eef5f8;
+  border: 1px solid #d5e2e7;
+  border-radius: 8px;
+}
+
+.answer-options {
+  display: grid;
+  gap: 12px;
+}
+
+button {
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  background: #24735f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #195446;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.answer-button {
+  width: 100%;
+  color: #213143;
+  background: #ffffff;
+  border: 1px solid #bdcbd8;
+  text-align: left;
+}
+
+.answer-button:hover:not(:disabled) {
+  color: #ffffff;
+  background: #2167a8;
+}
+
+.answer-button.correct {
+  color: #ffffff;
+  background: #24735f;
+  border-color: #24735f;
+}
+
+.answer-button.incorrect {
+  color: #ffffff;
+  background: #b93442;
+  border-color: #b93442;
+}
+
+.quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.secondary-button {
+  color: #2167a8;
+  background: #e8f0f8;
+}
+
+.secondary-button:hover:not(:disabled) {
+  color: #ffffff;
+  background: #2167a8;
+}
+
+.feedback,
+.score-text,
+.status-text {
+  margin: 16px 0 0;
+  font-weight: 700;
+}
+
+.feedback {
+  min-height: 24px;
+}
+
+.correct-text {
+  color: #176247;
+}
+
+.incorrect-text {
+  color: #b93442;
+}
+
+.joke-box {
+  min-height: 160px;
+  margin-bottom: 18px;
+}
+
+#jokePunchline {
+  margin-bottom: 0;
+  color: #155f4e;
+  font-weight: 700;
+}
+
+footer {
+  padding: 24px;
+  color: #5c6977;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .hero,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .responsive-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  h1 {
+    font-size: 2.45rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-bar,
+  .nav-links,
+  .quiz-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .hero,
+  main {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .hero-stats,
+  .responsive-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-card,
+  .panel {
+    padding: 22px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}

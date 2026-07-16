@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#f8fbfb"/>
+  <g fill="#0b7285" opacity="0.14">
+    <ellipse cx="300" cy="320" rx="80" ry="90"/>
+    <ellipse cx="500" cy="320" rx="80" ry="90"/>
+  </g>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI,Arial" font-size="36" fill="#0b7285">Earbuds</text>
+</svg>

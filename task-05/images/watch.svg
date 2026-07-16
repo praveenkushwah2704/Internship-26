@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#fbfcfd"/>
+  <circle cx="400" cy="300" r="160" fill="#ffffff" stroke="#e9f2f3"/>
+  <circle cx="400" cy="300" r="18" fill="#0b7285"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI,Arial" font-size="36" fill="#0b7285">Minimal Watch</text>
+</svg>

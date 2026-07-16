@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#f1f6f7"/>
+  <rect x="120" y="140" width="560" height="360" rx="28" fill="#ffffff" stroke="#e6f0f1"/>
+  <path d="M240 220c0-60 40-100 120-100s120 40 120 100" fill="#0b7285" opacity="0.12"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI,Arial" font-size="36" fill="#0b7285">Backpack</text>
+</svg>

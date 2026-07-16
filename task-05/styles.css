@@ -1,0 +1,44 @@
+:root{
+  --bg:#f7f7f8;
+  --card:#ffffff;
+  --accent:#0b7285;
+  --muted:#6b7280;
+  --radius:10px;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif;background:var(--bg);color:#0b0b0b}
+.container{max-width:var(--max-width);margin:0 auto;padding:16px}
+.site-header{background:linear-gradient(90deg,#e8f7f8,transparent);border-bottom:1px solid rgba(0,0,0,0.05)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.site-header h1{margin:0;font-size:1.1rem;color:var(--accent)}
+.controls{display:flex;gap:8px;align-items:center}
+input[type=search]{padding:8px 10px;border:1px solid #ddd;border-radius:6px;min-width:160px}
+button{background:var(--accent);color:#fff;border:0;padding:8px 10px;border-radius:6px;cursor:pointer}
+
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+.product{background:var(--card);border-radius:var(--radius);padding:12px;box-shadow:0 1px 4px rgba(10,10,10,0.04);display:flex;flex-direction:column}
+.product img{width:100%;height:160px;object-fit:cover;border-radius:8px;background:#eee}
+.product .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.product h3{margin:8px 0 0;font-size:1rem}
+.product p{margin:6px 0 0;color:var(--muted);font-size:0.9rem}
+.product .actions{display:flex;gap:8px;margin-top:10px}
+
+.cart{position:fixed;right:16px;top:80px;width:320px;max-width:90vw;background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,0.12)}
+.cart.hidden{display:none}
+.cart h2{margin:0 0 10px}
+.cart ul{list-style:none;padding:0;margin:0;max-height:300px;overflow:auto}
+.cart li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f0f0f0}
+.cart-footer{display:flex;justify-content:space-between;margin-top:10px}
+
+.site-footer{padding:20px 0;color:var(--muted);font-size:0.9rem}
+
+@media(min-width:800px){
+  .product-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:1100px){
+  .product-grid{grid-template-columns:repeat(4,1fr)}
+}
+
+/* accessibility focus */
+button:focus, input:focus{outline:3px solid rgba(11,114,133,0.18);outline-offset:2px}

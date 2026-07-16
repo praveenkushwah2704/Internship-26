@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task 05 — Mini Shop</title>
+  <meta name="description" content="Responsive mini shop demo — performance and cross-browser friendly." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Mini Shop</h1>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search products…" aria-label="Search products">
+        <button id="cartBtn" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="products" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <aside id="cart" class="cart hidden" aria-hidden="true">
+    <h2>Your Cart</h2>
+    <button id="closeCart" class="close">Close</button>
+    <ul id="cartItems"></ul>
+    <div class="cart-footer">
+      <button id="clearCart">Clear</button>
+      <button id="checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer container">
+    <p>Built for Task 05 — responsive, performant demo.</p>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
